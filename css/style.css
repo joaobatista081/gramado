@@ -4038,3 +4038,12 @@ main.sobre-page > .hero {
         grid-template-columns: 1fr;
     }
 }
+/* ALINHAMENTO DOS CARTÕES HISTÓRICOS */
+
+.sobre-page .directors-list {
+    align-items: start;
+}
+
+.sobre-page .director-record {
+    align-self: start;
+}
