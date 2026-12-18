@@ -124,14 +124,23 @@
 .sobre-page .history-hero::before {
     content: "1982";
     position: absolute;
-    right: 5%;
-    bottom: -85px;
+    right: 2%;
+    bottom: -45px;
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: clamp(180px, 30vw, 390px);
+    font-size: clamp(150px, 30vw, 390px);
     font-weight: 800;
     line-height: 1;
     color: rgba(255,255,255,.035);
     pointer-events: none;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .sobre-page .history-hero::before {
+        right: 0;
+        bottom: -15px;
+        font-size: 42vw;
+    }
 }
 
 .sobre-page .hero-content {

@@ -4058,3 +4058,15 @@ main.sobre-page > .hero {
     break-inside: avoid;
     vertical-align: top;
 }
+/* ESPAÇAMENTO DO MENU MOBILE */
+@media (max-width: 768px) {
+    header nav {
+        gap: 10px !important;
+        padding: 18px 22px !important;
+    }
+
+    header nav a {
+        padding: 7px 0 !important;
+        line-height: 1.4;
+    }
+}
