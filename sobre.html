@@ -359,12 +359,12 @@
     max-width: 650px;
 }
 
-.sobre-page .directors-list {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 13px;
+.sobre-page .director-record {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 13px;
+    break-inside: avoid;
+    vertical-align: top;
 }
 
 .sobre-page .director-record {
@@ -656,9 +656,9 @@
         padding: 28px;
     }
 
-    .sobre-page .directors-list {
-        grid-template-columns: 1fr;
-    }
+.sobre-page .directors-list {
+    columns: 1;
+}
 
     .sobre-page .legacy-grid {
         grid-template-columns: 1fr;
