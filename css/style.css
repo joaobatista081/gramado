@@ -3929,19 +3929,15 @@ main.sobre-page > .hero {
         padding: 30px 0 50px !important;
     }
 }
-
-/* =====================================
-   HERO — AJUSTE DE POSICIONAMENTO
-===================================== */
-
+/* AJUSTE DA POSIÇÃO DO CONTEÚDO DO BANNER INICIAL */
 @media (min-width: 801px) {
-    .hero {
-        min-height: 590px;
-        align-items: flex-start;
+    #inicio.hero {
+        min-height: 620px !important;
+        align-items: flex-start !important;
     }
 
-    .hero-inner {
-        margin: 0 auto;
-        padding: 95px 0 70px;
+    #inicio.hero .hero-inner {
+        margin: 0 auto !important;
+        padding: 55px 0 40px !important;
     }
 }
