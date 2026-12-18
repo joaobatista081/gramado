@@ -4047,3 +4047,16 @@ main.sobre-page > .hero {
 .sobre-page .director-record {
     align-self: start;
 }
+/* CADA DIRETORIA COM ALTURA INDEPENDENTE */
+
+.sobre-page .directors-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+}
+
+.sobre-page .director-record {
+    align-self: start;
+    height: fit-content;
+    min-height: 0;
+}
