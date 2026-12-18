@@ -4070,3 +4070,9 @@ main.sobre-page > .hero {
         line-height: 1.4;
     }
 }
+/* MOBILE — APROXIMAR TÍTULO DO MENU */
+@media (max-width: 520px) {
+    #inicio.hero .hero-inner {
+        padding-top: 25px !important;
+    }
+}
