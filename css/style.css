@@ -3977,10 +3977,6 @@ main.sobre-page > .hero {
     margin-top: 18px;
 }
 
-.sobre-page .current-board summary {
-    min-height: 95px;
-}
-
 .sobre-page .current-board .director-year {
     color: #e4cb83;
     font-size: 43px;
@@ -4047,16 +4043,18 @@ main.sobre-page > .hero {
 .sobre-page .director-record {
     align-self: start;
 }
-/* CADA DIRETORIA COM ALTURA INDEPENDENTE */
+/* DIRETORIAS — COLUNAS INDEPENDENTES */
 
 .sobre-page .directors-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
+    display: block;
+    columns: 2;
+    column-gap: 26px;
 }
 
 .sobre-page .director-record {
-    align-self: start;
-    height: fit-content;
-    min-height: 0;
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 14px;
+    break-inside: avoid;
+    vertical-align: top;
 }
